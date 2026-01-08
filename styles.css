@@ -1,0 +1,73 @@
+.body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f9f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2f7d32;
+            margin-bottom: 10px;
+        }
+
+        .success {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .product {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 15px;
+        }
+
+        .product img {
+            width: 90px;
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+
+        .summary, .shipping {
+            margin-top: 25px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #2f7d32;
+        }
+
+        .total {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1b5e20;
+        }
+
+        .btn {
+            margin-top: 30px;
+            display: inline-block;
+            background: #2f7d32;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #256428;
+        }
